@@ -1,27 +1,18 @@
-# Turkish Street Food Mildura — upgraded website
+# Turkish Street Food Mildura — red / black / white redesign
 
-Responsive one-page website built with plain HTML, CSS and JavaScript. No paid builder, framework or build step required.
+This version changes the visual identity to a bold red, black and white palette and adds a full menu section grouped into Kebabs & Turkish Favourites, Gözleme, Nugget Deals, and Drinks & Sweets.
 
-## Preview
-Extract the ZIP and open `index.html` in a browser. For a local server, run `py -m http.server 8000` in this folder and visit `http://localhost:8000`.
+## Files
+- `index.html` — page content, menu, and SEO metadata
+- `styles.css` — responsive layout and red / black / white styling
+- `script.js` — mobile navigation and reveal effects
+- `favicon.svg` — site icon
 
-## Update the existing GitHub site
-1. Open the existing repository: https://github.com/lskilled2601-glitch/turkish-street-food-mildura
-2. Upload and replace the five files in this folder (`index.html`, `styles.css`, `script.js`, `favicon.svg`, `README.md`). Keep them in the repository root.
-3. Commit the changes. Cloudflare should rebuild automatically if the GitHub connection is still active.
-4. Check the live site on desktop and mobile after the deployment finishes.
+## Publish
+Replace the existing files in the GitHub repository with these files and commit. Cloudflare should redeploy automatically if the repository integration is still active.
 
-## Important verification before selling/handing over
-- Confirm the business name, phone number and address with the owner.
-- Opening hours remain “Call to confirm today's hours” because verified hours were not available.
-- The menu is presented as a short sample, with no prices. Confirm current dishes and descriptions with the owner.
-- No review quotes have been fabricated. The reviews button sends visitors to Google search results; only add direct excerpts after verifying them and getting permission to reuse them.
-- Food photographs are illustrative Unsplash stock images, not photos of this business. Replace them with owner-supplied or properly licensed photos before representing them as the restaurant's own food or using the site as a final commercial handover.
-- Get owner approval for the final copy, photos, logo/branding and publication.
+## Menu accuracy
+Menu names, descriptions and prices were transcribed from publicly available Uber Eats and DoorDash listings on 28 November 2026. Online menus can change; the restaurant should confirm all prices, items and availability before this site is treated as the official menu. The website includes a note explaining this to visitors.
 
-## Included improvements
-- Stronger mobile navigation and persistent mobile call button
-- Dedicated customer-feedback section without invented testimonials
-- Clearer contact and directions actions
-- Refined responsive layout, image hover treatment, scroll reveal and reduced-motion support
-- SEO metadata and Restaurant structured data
+## Before handing to the business
+Images are illustrative stock photography, not verified photos of the restaurant. Replace them with owner-approved images. Opening hours are not published because they have not been confirmed. The business should also confirm its exact street number/address before launch.
