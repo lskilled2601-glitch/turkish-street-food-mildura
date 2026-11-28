@@ -31,3 +31,10 @@ Open `index.html` in a browser. For a local server, run `py -m http.server 8000`
 - Phone number currently shown: 0422 514 309.
 
 No changes are pushed to GitHub or Cloudflare from this ZIP. Upload the files yourself to publish the replacement.
+
+## Latest requested layout fixes
+
+- Removed the featured “Find your new favourite / Taste of Turkey Box” panel from above the menu list. The main hero and story food photographs remain on the page, and the Taste of Turkey Box stays listed as a regular menu item.
+- The “Explore the full menu” button and other full-menu links now jump directly to the first menu category.
+- Rebuilt the red ticker as a seamless horizontal marquee so the full text is not clipped on narrow mobile screens.
+- Stacked the mobile footer content and footer details vertically to prevent the tagline and store details from overlapping.

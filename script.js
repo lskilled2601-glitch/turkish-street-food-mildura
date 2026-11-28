@@ -22,7 +22,7 @@
   if (year) year.textContent = String(new Date().getFullYear());
 
   const revealTargets = document.querySelectorAll(
-    '.menu-feature, .menu-category, .story-copy, .review-card, .visit-panel'
+    '.menu-category, .story-copy, .review-card, .visit-panel'
   );
 
   if ('IntersectionObserver' in window) {
