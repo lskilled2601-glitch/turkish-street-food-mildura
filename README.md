@@ -1,32 +1,27 @@
-# Turkish Street Food Mildura — website starter
+# Turkish Street Food Mildura — upgraded website
 
-A responsive one-page website built with plain HTML, CSS and JavaScript. No paid builder, framework or build step is required.
+Responsive one-page website built with plain HTML, CSS and JavaScript. No paid builder, framework or build step required.
 
-## Preview locally
-1. Extract the ZIP.
-2. Open `index.html` in Chrome, Edge or Firefox.
-3. For a local server (recommended), open a terminal in this folder and run:
-   - Windows: `py -m http.server 8000`
-   - Then visit `http://localhost:8000`
+## Preview
+Extract the ZIP and open `index.html` in a browser. For a local server, run `py -m http.server 8000` in this folder and visit `http://localhost:8000`.
 
-## Publish free with Cloudflare Pages
-1. Create a free Cloudflare account and a GitHub account if you do not already have them.
-2. Create a new GitHub repository and upload the files in this folder (keep `index.html` at the repository root).
-3. In Cloudflare, open **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-4. Select the repository.
-5. Choose **None** for the framework preset. Leave the build command blank and set the output directory to `/` (or `.` if the UI requires a dot).
-6. Deploy. Cloudflare will provide a free `*.pages.dev` address.
+## Update the existing GitHub site
+1. Open the existing repository: https://github.com/lskilled2601-glitch/turkish-street-food-mildura
+2. Upload and replace the five files in this folder (`index.html`, `styles.css`, `script.js`, `favicon.svg`, `README.md`). Keep them in the repository root.
+3. Commit the changes. Cloudflare should rebuild automatically if the GitHub connection is still active.
+4. Check the live site on desktop and mobile after the deployment finishes.
 
-## Before handing this to the business
-- Confirm the business name, phone number and street address with the owner.
-- Confirm opening hours and replace the “Call to confirm today's hours” line only after the owner verifies them.
-- Add 2–3 genuine customer review excerpts only with permission or from a source you are allowed to reuse. No review quotes have been invented in this draft.
-- Confirm the menu items and descriptions with the owner; prices are intentionally omitted.
-- Replace the sample stock photos with the business's own food and venue photography if possible. Current photos are remote Unsplash images and require an internet connection.
-- Ask the owner to approve the final website, wording, photography and any use of their branding before publishing.
+## Important verification before selling/handing over
+- Confirm the business name, phone number and address with the owner.
+- Opening hours remain “Call to confirm today's hours” because verified hours were not available.
+- The menu is presented as a short sample, with no prices. Confirm current dishes and descriptions with the owner.
+- No review quotes have been fabricated. The reviews button sends visitors to Google search results; only add direct excerpts after verifying them and getting permission to reuse them.
+- Food photographs are illustrative Unsplash stock images, not photos of this business. Replace them with owner-supplied or properly licensed photos before representing them as the restaurant's own food or using the site as a final commercial handover.
+- Get owner approval for the final copy, photos, logo/branding and publication.
 
-## Notes
-- Phone links are tap-to-call.
-- Directions links open Google Maps.
-- The page includes responsive layout, reduced-motion support, scroll reveal/parallax, basic SEO metadata and Restaurant structured data.
-- No custom domain is included; a custom domain usually costs money.
+## Included improvements
+- Stronger mobile navigation and persistent mobile call button
+- Dedicated customer-feedback section without invented testimonials
+- Clearer contact and directions actions
+- Refined responsive layout, image hover treatment, scroll reveal and reduced-motion support
+- SEO metadata and Restaurant structured data
